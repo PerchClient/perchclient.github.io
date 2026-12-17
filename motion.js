@@ -22,3 +22,12 @@ function update(){
 }
 addEventListener('scroll',update,{passive:true})
 update()
+function showAnswer(){
+  const target=document.getElementById(location.hash.slice(1))
+  if(target instanceof HTMLDetailsElement){
+    target.open=true
+    target.scrollIntoView({block:'start'})
+  }
+}
+addEventListener('hashchange',showAnswer)
+showAnswer()

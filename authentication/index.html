@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://perchclient.github.io/authentication/">
+<meta property="og:url" content="https://perchclient.github.io/authentication/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Microsoft sign-in — Perch Client">
+<meta property="og:description" content="Perch uses Microsoft authentication to connect your Minecraft Java Edition profile to the desktop launcher. This website has no sign-in form.">
+<title>Microsoft sign-in — Perch Client</title>
+<meta name="description" content="Perch uses Microsoft authentication to connect your Minecraft Java Edition profile to the desktop launcher. This website has no sign-in form.">
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css" integrity="sha384-K3+FwipxLZGxSmAVnGgsc3eFTAXWvRpRVJnP3KX1c2M+MAj3dWZWKPkV8xF5PmGI">
+<link rel="stylesheet" href="/pages.css" integrity="sha384-Cy2B/gY8Xzt2W5snF/+kJh+31zMISN1SO8jU39FYro+HHIzgMjWTg6gAD+1Ryj9/">
+</head>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></symbol>
+<symbol id="win" viewBox="0 0 20 20"><path stroke="none" fill="currentColor" d="M1 1h8.3v8.3H1zm9.7 0H19v8.3h-8.3zM1 10.7h8.3V19H1zm9.7 0H19V19h-8.3z"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/logo.svg" alt="">Perch Client</a>
+<nav><a href="/#features">Features</a><a href="/#install">Setup</a><a href="/#play">Play guide</a><a href="/#faq">FAQ</a></nav>
+<a class="btn small" href="/download/"><svg><use href="#down"/></svg>Download</a>
+</div></header>
+<main class="wrap document">
+<p class="label">Perch Client</p><h1>Microsoft sign-in</h1>
+<p class="lead">Perch uses Microsoft authentication to connect your Minecraft Java Edition profile to the desktop launcher. This website has no sign-in form.</p>
+<article>
+<h2>Start in the launcher</h2>
+<p>Choose to add an account in Perch. The launcher requests a temporary device code from Microsoft. Only use a code displayed by your own launcher during a sign-in you started.</p>
+<h2>Approve in your browser</h2>
+<p>Visit Microsoft’s verification page using the address shown in the launcher. Check the domain, application name, account and permissions before approving. Cancel if you don’t recognize the app or the request. Enter your password only on Microsoft’s sign-in page.</p>
+<h2>What the permissions mean</h2>
+<p><strong>XboxLive.signin</strong> lets Perch authenticate with Xbox services for Minecraft. <strong>offline_access</strong> lets it request a refresh token to renew a session without repeating the browser step every time. It does not grant a game license.</p>
+<h2>How your profile loads</h2>
+<p>After approval, Perch exchanges Microsoft authorization for Xbox Live and Xbox Secure Token Service (XSTS) credentials. Minecraft Services uses those credentials to issue a game session and return your Java profile, including your player name and unique identifier.</p>
+<h2>Disconnect an account</h2>
+<p>Remove the saved account in the launcher. To withdraw permission separately, review <a href="https://account.live.com/consent/Manage">apps with access to your Microsoft account</a> and remove the relevant permission. An existing session may remain active until it expires.</p>
+<p>See the <a href="/privacy/">privacy policy</a> for local storage details. Never send anyone a sign-in code, access token, or account file.</p></article>
+<small class="notice">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</small>
+</main><footer><div class="wrap resources" role="navigation" aria-label="Project information"><a href="/download/">Download Perch</a><a href="/authentication/" aria-current="page">Microsoft sign-in</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of service</a><a href="/contact/">Contact Perch</a></div><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="">Perch Client</a><small><a href="/OFL.txt">Outfit font license</a> · <a href="https://github.com/PerchClient/perchclient.github.io">Website source</a></small></div></footer></body></html>

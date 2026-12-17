@@ -31,3 +31,46 @@ function showAnswer(){
 }
 addEventListener('hashchange',showAnswer)
 showAnswer()
+
+// Keep native details semantics and let a second tap reverse the current slide.
+if (Element.prototype.animate) {
+  document.querySelectorAll('.faq details').forEach(item => {
+    const summary = item.querySelector('summary')
+    const answer = document.createElement('div')
+    answer.className = 'answer'
+    while (summary.nextSibling) answer.append(summary.nextSibling)
+    item.append(answer)
+    let slide
+
+    function settle(open) {
+      item.open = open
+      item.classList.remove('closing')
+      slide?.cancel()
+      slide = null
+    }
+
+    summary.addEventListener('click', event => {
+      event.preventDefault()
+      const opening = !item.open || item.classList.contains('closing')
+      if (reduce.matches) return settle(opening)
+      item.classList.toggle('closing', !opening)
+      if (slide) {
+        slide.reverse()
+        return
+      }
+      item.open = true
+      slide = answer.animate([
+        { height: '0px', opacity: 0 },
+        { height: answer.scrollHeight + 'px', opacity: 1 }
+      ], { duration: 330, easing: 'cubic-bezier(.35,0,.2,1)', fill: 'both' })
+      if (!opening) {
+        slide.currentTime = 330
+        slide.reverse()
+      }
+      slide.onfinish = () => settle(!item.classList.contains('closing'))
+    })
+    addEventListener('hashchange', () => {
+      if (item.id && location.hash === '#' + item.id) settle(true)
+    })
+  })
+}

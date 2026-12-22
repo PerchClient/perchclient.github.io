@@ -1,8 +1,0 @@
-.faq details,.faq summary,.faq a{-webkit-tap-highlight-color:transparent}
-.faq summary{color:#fff;-webkit-user-select:none;user-select:none;touch-action:manipulation;transition:opacity .18s ease}
-.faq summary:active{opacity:.68}
-.faq summary:after{flex:none;align-self:center;line-height:1}
-.faq details.closing summary:after{transform:rotate(0deg)}
-.faq .answer{display:flow-root;overflow:hidden}
-.faq .answer p,.faq .answer code{animation:none}
-.faq .answer a:focus-visible{outline-offset:0}
